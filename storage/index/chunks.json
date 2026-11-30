@@ -1,0 +1,272 @@
+[
+  {
+    "id": "3a2b69e90b76c7c4",
+    "source": "01_registration.md",
+    "title": "Course Registration and Withdrawal",
+    "section": "REG-101: Adding and dropping classes",
+    "text": "Students register through the Northbridge University student portal after meeting their academic adviser. A standard full-time undergraduate load is 12 to 18 credits per semester. Taking 19 to 21 credits requires written approval from the department chair. More than 21 credits is not permitted.\n\nThe add/drop period ends at 17:00 on the tenth teaching day of the semester. During this period, a student may add an available class or remove a class without a withdrawal notation. A seat on a waiting list does not count as registration. Students must check that the class appears on their final timetable.",
+    "token_start": 0,
+    "token_end": 114
+  },
+  {
+    "id": "dda00e310ac92365",
+    "source": "01_registration.md",
+    "title": "Course Registration and Withdrawal",
+    "section": "REG-105: Withdrawal and study breaks",
+    "text": "After the add/drop period, a student may withdraw from a course until the end of teaching week eight. The transcript records a W, which does not affect the grade point average. Withdrawal does not automatically produce a tuition refund; the refund schedule in FIN-200 applies separately.\n\nA student who needs to pause all studies should submit a leave-of-absence request to the Registrar before the next semester starts. An approved leave may last one or two semesters. The student must contact the Registrar at least 30 days before returning. Leaving classes without an approved withdrawal or leave can result in failing grades.",
+    "token_start": 0,
+    "token_end": 122
+  },
+  {
+    "id": "7a0c1a012313248b",
+    "source": "01_registration.md",
+    "title": "Course Registration and Withdrawal",
+    "section": "Prerequisites and registration holds",
+    "text": "A prerequisite must be completed with a passing grade before a student takes the dependent course. An instructor may recommend an exception, but only the department chair may approve it. Unpaid tuition or missing admission documents can place a hold on registration. The office that created the hold must clear it before registration can proceed.",
+    "token_start": 0,
+    "token_end": 62
+  },
+  {
+    "id": "1a7fa0ea85901fd3",
+    "source": "02_library.md",
+    "title": "Library Borrowing and Study Spaces",
+    "section": "LIB-204: Books, renewals and overdue loans",
+    "text": "Undergraduates may borrow up to six standard collection books at a time for 14 days. Postgraduate students may borrow up to ten standard collection books for 28 days. A book can be renewed twice through the library account if no other reader has reserved it. Reference books remain inside the library and cannot be borrowed overnight.\n\nThere is a two-day grace period after a standard book's due date. After the grace period, an overdue charge of 10 campus credits per book per day applies. The charge is capped at 300 campus credits per book. A lost book requires a replacement payment plus a processing fee of 50 campus credits. Students should report loss promptly to the circulation desk.",
+    "token_start": 0,
+    "token_end": 134
+  },
+  {
+    "id": "4d16d5993e665948",
+    "source": "02_library.md",
+    "title": "Library Borrowing and Study Spaces",
+    "section": "Group study rooms and opening hours",
+    "text": "The main library opens from 08:00 to 22:00 on weekdays and from 10:00 to 18:00 on weekends during teaching weeks. Examination-week opening hours are announced separately and are not specified in this handbook.\n\nGroups of two to six students may reserve a study room for up to two hours per day using the library booking system. A reservation is released if nobody checks in within 15 minutes. Food is prohibited in study rooms, but covered drinks are allowed. Quiet individual work belongs in the silent reading area on the second floor.",
+    "token_start": 0,
+    "token_end": 108
+  },
+  {
+    "id": "75bc5c2d2c615421",
+    "source": "02_library.md",
+    "title": "Library Borrowing and Study Spaces",
+    "section": "Research assistance",
+    "text": "Subject librarians offer 30-minute appointments for finding scholarly literature and managing references. Students can request an appointment through the library help form. Librarians help with searching and citation techniques; they do not write assignments or supply finished literature reviews.",
+    "token_start": 0,
+    "token_end": 47
+  },
+  {
+    "id": "8058aade2b16b2d1",
+    "source": "03_financial_aid.md",
+    "title": "Scholarships and Emergency Financial Support",
+    "section": "SCH-101: Merit scholarship renewal",
+    "text": "The Northbridge Merit Scholarship pays 40 percent of undergraduate tuition for one academic year. It does not cover accommodation, meals, transport or laboratory equipment charges. First-year selection uses the admission score and available scholarship places.\n\nTo renew the scholarship, a recipient must achieve a cumulative GPA of at least 3.50, complete at least 24 credits during the academic year, and have no confirmed academic misconduct finding. Renewal applications close on 15 July each year. Meeting these conditions permits consideration but does not guarantee funding, because renewal also depends on the annual scholarship budget.",
+    "token_start": 0,
+    "token_end": 111
+  },
+  {
+    "id": "72b9095b557bb921",
+    "source": "03_financial_aid.md",
+    "title": "Scholarships and Emergency Financial Support",
+    "section": "Need-based bursary",
+    "text": "The need-based bursary is separate from the merit scholarship. Applicants submit household income evidence and a short explanation of financial circumstances to the Financial Aid Office. Awards are assessed each semester and cannot exceed 25 percent of that semester's tuition. Students may apply for both schemes, but combined tuition awards cannot exceed the tuition actually charged.",
+    "token_start": 0,
+    "token_end": 67
+  },
+  {
+    "id": "fbfc44b931a60870",
+    "source": "03_financial_aid.md",
+    "title": "Scholarships and Emergency Financial Support",
+    "section": "Emergency hardship grant",
+    "text": "The Student Support Fund offers a one-time emergency grant of up to 8,000 campus credits per academic year for unexpected essential expenses. Examples include urgent travel after a family crisis or replacing essential study materials after a fire. The fund does not pay routine tuition balances.\n\nSubmit the hardship form, a brief explanation, and supporting receipts or cost estimates to the Financial Aid Office. A decision is normally issued within five working days. The grant does not need to be repaid. This emergency grant is separate from the laptop loan service managed by IT Services.",
+    "token_start": 0,
+    "token_end": 110
+  },
+  {
+    "id": "7eee429adb1f2ea7",
+    "source": "04_assessment.md",
+    "title": "Assessment, Attendance and Appeals",
+    "section": "ATT-110: Class attendance",
+    "text": "Students must attend at least 75 percent of the scheduled sessions in each taught course to be eligible for its final examination. An absence supported by approved medical evidence is recorded as excused and is excluded from the attendance calculation. A student should upload evidence to the department office within five working days of returning.\n\nAn attendance warning is issued when a student's attendance falls below 80 percent. A warning is an opportunity to discuss support and does not itself remove examination eligibility. Instructors publish attendance records weekly. Students should report recording errors within seven calendar days.",
+    "token_start": 0,
+    "token_end": 107
+  },
+  {
+    "id": "ee4e5c5da1f8c88a",
+    "source": "04_assessment.md",
+    "title": "Assessment, Attendance and Appeals",
+    "section": "Late work and short extensions",
+    "text": "An assignment submitted late loses five percentage points for each calendar day of delay, up to three days. After three days it receives zero unless an extension has been approved. Work is considered submitted when the learning platform records a successful upload, rather than when the student starts uploading.\n\nStudents facing illness or another unexpected disruption may request an extension of up to seven calendar days from the course instructor. Submit the request before the deadline where possible and provide relevant evidence. An approved extension changes the deadline; it does not change the assessment criteria. Longer interruptions should be discussed with the department office.",
+    "token_start": 0,
+    "token_end": 117
+  },
+  {
+    "id": "b5ad1544b4fb44a3",
+    "source": "04_assessment.md",
+    "title": "Assessment, Attendance and Appeals",
+    "section": "Assessment appeals",
+    "text": "A student may appeal an assessment result within ten working days after publication. Valid grounds include a calculation error, a procedural irregularity, or relevant evidence that could not reasonably have been supplied earlier. Disagreement with academic judgment alone is not a valid ground. Submit the appeal form and evidence to the Academic Registry. An independent reviewer normally responds within 15 working days.",
+    "token_start": 0,
+    "token_end": 70
+  },
+  {
+    "id": "c7f7153ee932d5f7",
+    "source": "05_it_services.md",
+    "title": "IT Accounts, Devices and Network Access",
+    "section": "IT-120: Account recovery and wireless internet",
+    "text": "Each student receives a university account after enrollment. The account provides access to email, the learning platform, library resources and campus wireless internet. Multifactor authentication is mandatory. Students must never share their password or approve an authentication request they did not initiate.\n\nIf a student is locked out after losing a phone, the IT Service Desk can reset multifactor authentication after checking the student's identity. Visit the desk with a university ID card or use the verified account recovery form. Do not send passwords or authentication codes by email. Connect to the Northbridge-Student wireless network using the university account credentials.",
+    "token_start": 0,
+    "token_end": 121
+  },
+  {
+    "id": "6711f00daa40eeb3",
+    "source": "05_it_services.md",
+    "title": "IT Accounts, Devices and Network Access",
+    "section": "IT-310: Temporary laptop loans",
+    "text": "Students whose personal computer is unavailable may borrow a laptop for up to seven calendar days from the IT Service Desk. Bring a valid university ID card and sign the equipment agreement. There is no rental fee, but the borrower is responsible for loss or damage.\n\nOne seven-day extension may be approved if no other student is waiting. Laptop availability is limited and cannot be guaranteed. Return the laptop, charger and carrying case together before the desk closes on the due date. This service is for temporary study access and does not transfer ownership of the device.",
+    "token_start": 0,
+    "token_end": 110
+  },
+  {
+    "id": "542846a057dad6f5",
+    "source": "05_it_services.md",
+    "title": "IT Accounts, Devices and Network Access",
+    "section": "Printing and support hours",
+    "text": "Each student account receives 200 monochrome printing pages per semester. Unused pages expire at the end of the semester and do not roll over. Additional pages can be purchased through the student portal. The IT Service Desk is open on weekdays from 09:00 to 17:00. Report technical issues through the help portal and include the error message and the affected service.",
+    "token_start": 0,
+    "token_end": 72
+  },
+  {
+    "id": "da316609ff58b72e",
+    "source": "06_accessibility.md",
+    "title": "Accessibility and Learning Support",
+    "section": "ACC-201: Arranging reasonable adjustments",
+    "text": "Students with a disability, long-term health condition or specific learning difference may request reasonable adjustments from the Accessibility Office. Examples include accessible teaching materials, permission to record lectures for personal study, and an adapted examination room. Adjustments are agreed individually; a diagnosis does not automatically determine a particular adjustment.\n\nBook an intake appointment and submit relevant professional evidence through the accessibility portal. The office prepares a support plan with the student and shares only the required adjustment information with teaching staff. Diagnostic details remain confidential. Students should begin the process at least three weeks before adjustments are needed.",
+    "token_start": 0,
+    "token_end": 111
+  },
+  {
+    "id": "5da6f9c33c33be5a",
+    "source": "06_accessibility.md",
+    "title": "Accessibility and Learning Support",
+    "section": "Examination accommodations",
+    "text": "Students with an approved support plan may receive additional examination time, rest breaks or assistive technology when specified in that plan. A common approved arrangement is 25 percent additional time, but the actual arrangement is based on individual assessment.\n\nTo put an existing plan into effect for final examinations, confirm the required arrangements with the Examinations Office at least 15 working days before the examination period. Late requests are considered where feasible but cannot be guaranteed. Examination accommodations do not reduce the learning outcomes or standards required to pass a course.",
+    "token_start": 0,
+    "token_end": 100
+  },
+  {
+    "id": "1967bb6881c45927",
+    "source": "06_accessibility.md",
+    "title": "Accessibility and Learning Support",
+    "section": "Study skills tutoring",
+    "text": "The Learning Support Centre provides free workshops on time management, note-taking and academic reading. Students can also book two individual study skills appointments per semester. These appointments are available to all students and do not require disability registration. Tutors help students develop strategies; they do not complete assessed work for them.",
+    "token_start": 0,
+    "token_end": 60
+  },
+  {
+    "id": "4aa2648ba40958f7",
+    "source": "07_housing.md",
+    "title": "Residence Halls and Accommodation",
+    "section": "RES-100: Residence applications and deposits",
+    "text": "Students apply for a residence place through the housing portal. First-year students who live more than 50 kilometres from campus receive priority, subject to available rooms. A place is confirmed only after the student accepts the accommodation agreement and pays the refundable deposit of 5,000 campus credits.\n\nThe deposit is returned within 30 calendar days after checkout, less any documented damage or unpaid accommodation charges. Normal wear is not charged as damage. Residents receive a room condition checklist at move-in and must report existing damage within 48 hours so it is not incorrectly attributed to them.",
+    "token_start": 0,
+    "token_end": 114
+  },
+  {
+    "id": "f06fb70212479c15",
+    "source": "07_housing.md",
+    "title": "Residence Halls and Accommodation",
+    "section": "Guests and quiet hours",
+    "text": "Quiet hours run from 22:00 to 07:00 every day. During quiet hours, music and conversation must not be audible outside the room. Overnight guests require advance approval from the residence office and may stay for no more than two nights in any seven-day period. Residents are responsible for their guests' conduct.\n\nCooking appliances with exposed heating elements are prohibited in bedrooms. Use the shared kitchen for cooking. Fire exits must remain clear. Repeated breaches of the residence agreement may lead to a formal conduct review and loss of accommodation.",
+    "token_start": 0,
+    "token_end": 106
+  },
+  {
+    "id": "5531d6392f76b290",
+    "source": "07_housing.md",
+    "title": "Residence Halls and Accommodation",
+    "section": "Maintenance and urgent faults",
+    "text": "Report routine maintenance through the housing portal with the room number and a description of the problem. The maintenance team normally acknowledges routine requests within two working days. For an active water leak, exposed electrical wiring or a failed external door lock, contact the residence duty desk immediately. Maintenance staff may enter a room to address an urgent hazard after announcing their presence.",
+    "token_start": 0,
+    "token_end": 69
+  },
+  {
+    "id": "49264ded94ffb6f6",
+    "source": "08_academic_integrity.md",
+    "title": "Academic Integrity and Responsible Use of AI",
+    "section": "INT-400: Original work and source acknowledgment",
+    "text": "Students must submit their own work and acknowledge ideas, text, code, images and data taken from other sources. Quotation marks are required around copied prose, together with a citation. Paraphrasing also requires a citation. Submitting another person's assignment as one's own is misconduct even when that person gave permission.\n\nGroup discussion is permitted when the assessment instructions allow it. Sharing a completed individual answer for another student to submit is not permitted. Students should keep working notes, drafts and relevant source records so they can explain how an assignment was produced.",
+    "token_start": 0,
+    "token_end": 112
+  },
+  {
+    "id": "b11bf779fbbf90bd",
+    "source": "08_academic_integrity.md",
+    "title": "Academic Integrity and Responsible Use of AI",
+    "section": "Generative AI in assessed work",
+    "text": "The assessment brief determines whether generative AI may be used. If the brief permits it, students must disclose the tool name, the purpose of use and the parts of the work affected. Students remain responsible for factual accuracy, references and any code they submit. An AI-produced reference must be checked against the actual source.\n\nIf the brief is silent, students must obtain written permission from the instructor before using AI to generate assessed content. Using a tool for spelling correction alone does not require an AI declaration. Never upload confidential university records or another student's personal information to a public AI service.",
+    "token_start": 0,
+    "token_end": 119
+  },
+  {
+    "id": "32c3c1776659b19b",
+    "source": "08_academic_integrity.md",
+    "title": "Academic Integrity and Responsible Use of AI",
+    "section": "Misconduct procedure",
+    "text": "A suspected case is referred to the Academic Integrity Office. The student receives the allegation and supporting evidence and has seven working days to respond. An independent panel reviews contested cases. Possible outcomes include no finding, a required learning activity, a mark penalty or a formal disciplinary sanction. A confirmed misconduct finding can affect merit scholarship renewal under SCH-101.",
+    "token_start": 0,
+    "token_end": 72
+  },
+  {
+    "id": "63d316366509a9b4",
+    "source": "09_fees.md",
+    "title": "Tuition Payments and Refunds",
+    "section": "FIN-200: Refunds after course withdrawal",
+    "text": "Tuition is refunded according to the date the Registrar receives the approved withdrawal request. Withdrawal during the first ten teaching days qualifies for a 100 percent tuition refund. Withdrawal after that period but by the end of teaching week four qualifies for a 50 percent tuition refund. No tuition refund is available after week four.\n\nThe registration administration fee is nonrefundable in every case. A W notation on the transcript does not establish refund eligibility. Students must complete the withdrawal process with the Registrar; simply stopping attendance does not create a refund request. Approved refunds normally take 20 working days to reach the original payment method.",
+    "token_start": 0,
+    "token_end": 131
+  },
+  {
+    "id": "3dea873768da05df",
+    "source": "09_fees.md",
+    "title": "Tuition Payments and Refunds",
+    "section": "Payment installments",
+    "text": "Tuition can be paid in full before classes begin or through an approved three-installment plan. Under the plan, 40 percent is due before the first teaching day, 30 percent by the end of week four, and 30 percent by the end of week eight. Apply for the plan through the Finance Office before the semester starts.\n\nAn overdue installment incurs a late charge of 200 campus credits after a five-working-day grace period. An unresolved tuition balance can prevent registration for the next semester. Students experiencing unexpected hardship should contact the Finance Office promptly and may separately seek emergency support from the Financial Aid Office.",
+    "token_start": 0,
+    "token_end": 123
+  },
+  {
+    "id": "e933c1e92d0ef9e3",
+    "source": "09_fees.md",
+    "title": "Tuition Payments and Refunds",
+    "section": "Account statements",
+    "text": "Itemized tuition statements are available in the student portal. Report a disputed charge to the Finance Office within 30 calendar days of its posting. Attach the statement and supporting payment evidence. Scholarship awards appear as credits after the Financial Aid Office confirms the award; a pending scholarship application does not postpone a payment deadline.",
+    "token_start": 0,
+    "token_end": 61
+  },
+  {
+    "id": "6f616df3ee9da0be",
+    "source": "10_computing_course.md",
+    "title": "CS-301: Applied Machine Learning Course Guide",
+    "section": "Prerequisites and teaching format",
+    "text": "CS-301 is a three-credit undergraduate course in applied machine learning. Students must have passed CS-201 Programming II and MA-210 Probability before enrolling. A prerequisite exception requires approval from the department chair under the registration policy. The course meets for two lecture hours and two laboratory hours each week.\n\nTopics include data preparation, linear models, classification, clustering, evaluation metrics and responsible machine learning. The laboratory uses Python, NumPy, pandas and scikit-learn. Students need a computer capable of running a Python notebook; a dedicated GPU is not required. Temporary equipment support is available through the IT laptop loan service.",
+    "token_start": 0,
+    "token_end": 132
+  },
+  {
+    "id": "f975a95003082ff2",
+    "source": "10_computing_course.md",
+    "title": "CS-301: Applied Machine Learning Course Guide",
+    "section": "Assessment structure",
+    "text": "The CS-301 final mark consists of laboratory exercises worth 25 percent, a midterm examination worth 20 percent, a team project worth 30 percent, and a final examination worth 25 percent. A total mark of at least 50 percent is required to pass. The university attendance eligibility rule also applies to the final examination.\n\nProject teams contain three or four students. Each team submits source code, a short report and a five-minute demonstration. The report must explain the dataset, preprocessing choices, model comparison and limitations. Each student also submits an individual contribution statement. Public datasets may be used if their license permits the intended use and their source is acknowledged.",
+    "token_start": 0,
+    "token_end": 137
+  },
+  {
+    "id": "5cd443d502d8b1b0",
+    "source": "10_computing_course.md",
+    "title": "CS-301: Applied Machine Learning Course Guide",
+    "section": "Project integrity and help",
+    "text": "The project brief permits AI assistance for explaining errors and suggesting tests. Teams must disclose the tool and how it was used. Passing off an entirely generated report as original analysis is prohibited. Students should consult the academic integrity policy for the general disclosure requirements.\n\nWeekly consultation takes place on Tuesdays from 14:00 to 16:00 in the computing laboratory. Students should bring a reproducible example when requesting debugging help. Consultation is intended to develop understanding and does not guarantee that an instructor will correct every error before submission.",
+    "token_start": 0,
+    "token_end": 104
+  }
+]
