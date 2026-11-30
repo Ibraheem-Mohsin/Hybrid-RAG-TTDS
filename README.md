@@ -51,47 +51,6 @@ It includes exact policy identifiers, paraphrasable explanations, and questions
 requiring more than one document. For example, a student may withdraw in week
 six, but the separate refund policy provides no tuition refund after week four.
 
-## Prerequisites and dependencies
-
-- **Python 3.11–3.12**; Python 3.12 is the tested version.
-- Internet access on first setup for Python packages and model downloads.
-- For generated answers: an **OpenAI API key**, API credits and internet access.
-  The default model is `gpt-6-luna`; select another Responses-compatible model
-  available to your project with `--model` or `OPENAI_MODEL`.
-- The MiniLM embedding model runs on the CPU and is downloaded on first use.
-  Document processing and search stay local; the chat model runs through the API.
-
-The Python dependencies are listed with pinned versions in `requirements.txt`
-and declared identically in `pyproject.toml`: NumPy 1.26.4, Sentence Transformers 5.7.0, Transformers 4.57.6, SciPy 1.17.1, scikit-learn 1.8.0, Streamlit 1.67.0
-and python-dotenv 1.2.2,
-plus pytest 8.4.2 for the tests. `tests/test_requirements.py` checks that the two
-files agree. PyTorch is explicitly pinned to 2.2.2 for Intel macOS compatibility.
-BM25 is implemented in the repository so its formula and persisted postings are
-easy to inspect. Python's standard library handles the authenticated API request,
-so a separate OpenAI SDK dependency is unnecessary.
-
-The dependency pins retain **Torch 2.2.2 for Intel macOS** and use the
-requested **Transformers 4.57.6**, with **Sentence Transformers 5.7.0**.
-Hugging Face Hub is pinned to **0.36.2** because Transformers 4.57.6 requires
-Hub below 1.0. Sentence Transformers 6.3.0 requires Transformers 5.x, so 5.7.0
-is used for this 4.57 setup. **Streamlit 1.67.0**, packaging 26.1 and
-python-dotenv 1.2.2 remain unchanged.
-
-Two compatibility pins are essential: **NumPy 1.26.4**, because the Torch 2.2.2
-NumPy bridge fails with NumPy 2, and **PyArrow 25.0.1**, because PyArrow 26 requires
-NumPy 2 even though this conditional requirement is absent from its package
-metadata. SciPy 1.17.1 and scikit-learn 1.8.0 support NumPy 1.26.4. Use Python
-3.11 or 3.12.
-
-This combination was checked on Python 3.12 / Intel macOS with real MiniLM
-indexing and retrieval, mocked API generation, and Streamlit app startup and
-question submission. No paid API requests were made. Earlier saved verification
-artifacts describe the previous dependency versions.
-
-Sources: [Transformers 4.57.6 requirements](https://pypi.org/pypi/transformers/4.57.6/json),
-[Sentence Transformers 5.7.0 requirements](https://pypi.org/pypi/sentence-transformers/5.7.0/json),
-[Streamlit 1.67.0 requirements](https://pypi.org/pypi/streamlit/1.67.0/json), and
-[PyArrow's NumPy compatibility boundary](https://github.com/apache/arrow/issues/53954).
 
 ## Setup
 
