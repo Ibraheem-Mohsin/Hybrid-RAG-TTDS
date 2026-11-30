@@ -1,0 +1,422 @@
+{
+  "top_k_chunks": 3,
+  "candidate_k": 10,
+  "positive_questions": 16,
+  "metrics": {
+    "bm25": {
+      "hit_at_k": 0.9375,
+      "recall_at_k": 0.9375,
+      "mrr_at_k": 0.9375
+    },
+    "dense": {
+      "hit_at_k": 0.9375,
+      "recall_at_k": 0.9375,
+      "mrr_at_k": 0.9062
+    },
+    "hybrid": {
+      "hit_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 0.9375
+    }
+  },
+  "negative_gate_checks": [
+    {
+      "id": "negative-01",
+      "question": "Who won the 2022 FIFA World Cup?",
+      "max_retrieved_cosine": 0.07629992067813873,
+      "gate_abstained": true,
+      "gate_passed_by": null
+    },
+    {
+      "id": "negative-02",
+      "question": "What is the university vice chancellor's personal phone number?",
+      "max_retrieved_cosine": 0.28197216987609863,
+      "gate_abstained": true,
+      "gate_passed_by": null
+    }
+  ],
+  "positive_gate_abstentions": [],
+  "details": [
+    {
+      "id": "exact-01",
+      "question": "Under LIB-204, how many books may an undergraduate borrow, and for how long?",
+      "expected_sources": [
+        "02_library.md"
+      ],
+      "rankings": {
+        "bm25": [
+          "02_library.md",
+          "10_computing_course.md",
+          "05_it_services.md"
+        ],
+        "dense": [
+          "02_library.md",
+          "01_registration.md"
+        ],
+        "hybrid": [
+          "02_library.md",
+          "01_registration.md",
+          "09_fees.md"
+        ]
+      }
+    },
+    {
+      "id": "exact-02",
+      "question": "What GPA and completed credits does SCH-101 require for renewal?",
+      "expected_sources": [
+        "03_financial_aid.md"
+      ],
+      "rankings": {
+        "bm25": [
+          "03_financial_aid.md",
+          "08_academic_integrity.md",
+          "01_registration.md"
+        ],
+        "dense": [
+          "03_financial_aid.md",
+          "01_registration.md"
+        ],
+        "hybrid": [
+          "03_financial_aid.md",
+          "01_registration.md"
+        ]
+      }
+    },
+    {
+      "id": "exact-03",
+      "question": "What are the CS-301 prerequisites?",
+      "expected_sources": [
+        "10_computing_course.md"
+      ],
+      "rankings": {
+        "bm25": [
+          "10_computing_course.md",
+          "01_registration.md"
+        ],
+        "dense": [
+          "10_computing_course.md"
+        ],
+        "hybrid": [
+          "10_computing_course.md",
+          "01_registration.md"
+        ]
+      }
+    },
+    {
+      "id": "exact-04",
+      "question": "What does FIN-200 say about a withdrawal in teaching week three?",
+      "expected_sources": [
+        "09_fees.md"
+      ],
+      "rankings": {
+        "bm25": [
+          "09_fees.md",
+          "01_registration.md",
+          "06_accessibility.md"
+        ],
+        "dense": [
+          "01_registration.md",
+          "09_fees.md"
+        ],
+        "hybrid": [
+          "01_registration.md",
+          "09_fees.md"
+        ]
+      }
+    },
+    {
+      "id": "semantic-01",
+      "question": "My computer broke and I need a device to study for a few days. What can I do?",
+      "expected_sources": [
+        "05_it_services.md"
+      ],
+      "rankings": {
+        "bm25": [
+          "05_it_services.md",
+          "10_computing_course.md",
+          "03_financial_aid.md"
+        ],
+        "dense": [
+          "05_it_services.md",
+          "06_accessibility.md"
+        ],
+        "hybrid": [
+          "05_it_services.md",
+          "10_computing_course.md",
+          "03_financial_aid.md"
+        ]
+      }
+    },
+    {
+      "id": "semantic-02",
+      "question": "I cannot afford an unexpected essential expense. Is there money available that I do not have to pay back?",
+      "expected_sources": [
+        "03_financial_aid.md"
+      ],
+      "rankings": {
+        "bm25": [
+          "03_financial_aid.md",
+          "05_it_services.md",
+          "02_library.md"
+        ],
+        "dense": [
+          "03_financial_aid.md",
+          "09_fees.md"
+        ],
+        "hybrid": [
+          "03_financial_aid.md",
+          "05_it_services.md"
+        ]
+      }
+    },
+    {
+      "id": "semantic-03",
+      "question": "I lost the phone used to sign in and cannot get into my university account. Who can restore access?",
+      "expected_sources": [
+        "05_it_services.md"
+      ],
+      "rankings": {
+        "bm25": [
+          "05_it_services.md",
+          "02_library.md"
+        ],
+        "dense": [
+          "05_it_services.md",
+          "01_registration.md"
+        ],
+        "hybrid": [
+          "05_it_services.md"
+        ]
+      }
+    },
+    {
+      "id": "semantic-04",
+      "question": "A long-term condition makes timed tests difficult for me. How can I arrange extra time?",
+      "expected_sources": [
+        "06_accessibility.md"
+      ],
+      "rankings": {
+        "bm25": [
+          "06_accessibility.md",
+          "10_computing_course.md"
+        ],
+        "dense": [
+          "06_accessibility.md",
+          "04_assessment.md"
+        ],
+        "hybrid": [
+          "06_accessibility.md",
+          "02_library.md"
+        ]
+      }
+    },
+    {
+      "id": "semantic-05",
+      "question": "Can friends sleep in my residence room, and when must we keep the noise down?",
+      "expected_sources": [
+        "07_housing.md"
+      ],
+      "rankings": {
+        "bm25": [
+          "07_housing.md"
+        ],
+        "dense": [
+          "07_housing.md",
+          "02_library.md"
+        ],
+        "hybrid": [
+          "07_housing.md"
+        ]
+      }
+    },
+    {
+      "id": "semantic-06",
+      "question": "I think my published mark was calculated incorrectly. How long do I have to challenge it?",
+      "expected_sources": [
+        "04_assessment.md"
+      ],
+      "rankings": {
+        "bm25": [
+          "10_computing_course.md",
+          "07_housing.md",
+          "08_academic_integrity.md"
+        ],
+        "dense": [
+          "04_assessment.md",
+          "10_computing_course.md"
+        ],
+        "hybrid": [
+          "10_computing_course.md",
+          "04_assessment.md",
+          "08_academic_integrity.md"
+        ]
+      }
+    },
+    {
+      "id": "exact-05",
+      "question": "What are the CS-301 project team size and submission requirements?",
+      "expected_sources": [
+        "10_computing_course.md"
+      ],
+      "rankings": {
+        "bm25": [
+          "10_computing_course.md"
+        ],
+        "dense": [
+          "10_computing_course.md"
+        ],
+        "hybrid": [
+          "10_computing_course.md"
+        ]
+      }
+    },
+    {
+      "id": "exact-07",
+      "question": "What does LIB-204 say?",
+      "expected_sources": [
+        "02_library.md"
+      ],
+      "rankings": {
+        "bm25": [
+          "02_library.md"
+        ],
+        "dense": [
+          "08_academic_integrity.md",
+          "10_computing_course.md"
+        ],
+        "hybrid": [
+          "02_library.md",
+          "08_academic_integrity.md",
+          "10_computing_course.md"
+        ]
+      }
+    },
+    {
+      "id": "exact-06",
+      "question": "When is the merit scholarship renewal application deadline?",
+      "expected_sources": [
+        "03_financial_aid.md"
+      ],
+      "rankings": {
+        "bm25": [
+          "03_financial_aid.md",
+          "09_fees.md",
+          "08_academic_integrity.md"
+        ],
+        "dense": [
+          "03_financial_aid.md",
+          "09_fees.md"
+        ],
+        "hybrid": [
+          "03_financial_aid.md",
+          "09_fees.md"
+        ]
+      }
+    },
+    {
+      "id": "multi-01",
+      "question": "Can I withdraw in week six, and would any tuition be refunded?",
+      "expected_sources": [
+        "01_registration.md",
+        "09_fees.md"
+      ],
+      "rankings": {
+        "bm25": [
+          "09_fees.md",
+          "01_registration.md"
+        ],
+        "dense": [
+          "01_registration.md",
+          "09_fees.md"
+        ],
+        "hybrid": [
+          "01_registration.md",
+          "09_fees.md"
+        ]
+      }
+    },
+    {
+      "id": "multi-02",
+      "question": "What is the final exam weighting for CS-301 and what minimum attendance makes me eligible to sit it?",
+      "expected_sources": [
+        "10_computing_course.md",
+        "04_assessment.md"
+      ],
+      "rankings": {
+        "bm25": [
+          "04_assessment.md",
+          "10_computing_course.md"
+        ],
+        "dense": [
+          "10_computing_course.md",
+          "04_assessment.md"
+        ],
+        "hybrid": [
+          "10_computing_course.md",
+          "04_assessment.md"
+        ]
+      }
+    },
+    {
+      "id": "multi-03",
+      "question": "For the CS-301 project, what AI help is allowed and what information must an AI disclosure contain?",
+      "expected_sources": [
+        "10_computing_course.md",
+        "08_academic_integrity.md"
+      ],
+      "rankings": {
+        "bm25": [
+          "10_computing_course.md",
+          "08_academic_integrity.md"
+        ],
+        "dense": [
+          "10_computing_course.md",
+          "08_academic_integrity.md"
+        ],
+        "hybrid": [
+          "10_computing_course.md",
+          "08_academic_integrity.md"
+        ]
+      }
+    },
+    {
+      "id": "negative-01",
+      "question": "Who won the 2022 FIFA World Cup?",
+      "expected_sources": [],
+      "rankings": {
+        "bm25": [],
+        "dense": [
+          "05_it_services.md",
+          "09_fees.md",
+          "10_computing_course.md"
+        ],
+        "hybrid": [
+          "05_it_services.md",
+          "09_fees.md",
+          "10_computing_course.md"
+        ]
+      }
+    },
+    {
+      "id": "negative-02",
+      "question": "What is the university vice chancellor's personal phone number?",
+      "expected_sources": [],
+      "rankings": {
+        "bm25": [
+          "05_it_services.md",
+          "08_academic_integrity.md"
+        ],
+        "dense": [
+          "05_it_services.md",
+          "08_academic_integrity.md",
+          "03_financial_aid.md"
+        ],
+        "hybrid": [
+          "05_it_services.md",
+          "01_registration.md"
+        ]
+      }
+    }
+  ],
+  "note": "Toy document-level retrieval benchmark. This does not measure generated-answer accuracy or establish universal hybrid superiority."
+}

@@ -1,0 +1,151 @@
+{
+  "question": "Who won the 2022 FIFA World Cup?",
+  "mode": "hybrid",
+  "rankings": {
+    "bm25": [],
+    "dense": [
+      {
+        "chunk": {
+          "id": "6711f00daa40eeb3",
+          "source": "05_it_services.md",
+          "title": "IT Accounts, Devices and Network Access",
+          "section": "IT-310: Temporary laptop loans",
+          "text": "Students whose personal computer is unavailable may borrow a laptop for up to seven calendar days from the IT Service Desk. Bring a valid university ID card and sign the equipment agreement. There is no rental fee, but the borrower is responsible for loss or damage.\n\nOne seven-day extension may be approved if no other student is waiting. Laptop availability is limited and cannot be guaranteed. Return the laptop, charger and carrying case together before the desk closes on the due date. This service is for temporary study access and does not transfer ownership of the device.",
+          "token_start": 0,
+          "token_end": 110
+        },
+        "score": 0.07629992067813873,
+        "bm25_score": 0.0,
+        "cosine_score": 0.07629992067813873,
+        "bm25_rank": null,
+        "dense_rank": 1
+      },
+      {
+        "chunk": {
+          "id": "63d316366509a9b4",
+          "source": "09_fees.md",
+          "title": "Tuition Payments and Refunds",
+          "section": "FIN-200: Refunds after course withdrawal",
+          "text": "Tuition is refunded according to the date the Registrar receives the approved withdrawal request. Withdrawal during the first ten teaching days qualifies for a 100 percent tuition refund. Withdrawal after that period but by the end of teaching week four qualifies for a 50 percent tuition refund. No tuition refund is available after week four.\n\nThe registration administration fee is nonrefundable in every case. A W notation on the transcript does not establish refund eligibility. Students must complete the withdrawal process with the Registrar; simply stopping attendance does not create a refund request. Approved refunds normally take 20 working days to reach the original payment method.",
+          "token_start": 0,
+          "token_end": 131
+        },
+        "score": 0.07355232536792755,
+        "bm25_score": 0.0,
+        "cosine_score": 0.07355232536792755,
+        "bm25_rank": null,
+        "dense_rank": 2
+      },
+      {
+        "chunk": {
+          "id": "6f616df3ee9da0be",
+          "source": "10_computing_course.md",
+          "title": "CS-301: Applied Machine Learning Course Guide",
+          "section": "Prerequisites and teaching format",
+          "text": "CS-301 is a three-credit undergraduate course in applied machine learning. Students must have passed CS-201 Programming II and MA-210 Probability before enrolling. A prerequisite exception requires approval from the department chair under the registration policy. The course meets for two lecture hours and two laboratory hours each week.\n\nTopics include data preparation, linear models, classification, clustering, evaluation metrics and responsible machine learning. The laboratory uses Python, NumPy, pandas and scikit-learn. Students need a computer capable of running a Python notebook; a dedicated GPU is not required. Temporary equipment support is available through the IT laptop loan service.",
+          "token_start": 0,
+          "token_end": 132
+        },
+        "score": 0.06936773657798767,
+        "bm25_score": 0.0,
+        "cosine_score": 0.06936773657798767,
+        "bm25_rank": null,
+        "dense_rank": 3
+      },
+      {
+        "chunk": {
+          "id": "f975a95003082ff2",
+          "source": "10_computing_course.md",
+          "title": "CS-301: Applied Machine Learning Course Guide",
+          "section": "Assessment structure",
+          "text": "The CS-301 final mark consists of laboratory exercises worth 25 percent, a midterm examination worth 20 percent, a team project worth 30 percent, and a final examination worth 25 percent. A total mark of at least 50 percent is required to pass. The university attendance eligibility rule also applies to the final examination.\n\nProject teams contain three or four students. Each team submits source code, a short report and a five-minute demonstration. The report must explain the dataset, preprocessing choices, model comparison and limitations. Each student also submits an individual contribution statement. Public datasets may be used if their license permits the intended use and their source is acknowledged.",
+          "token_start": 0,
+          "token_end": 137
+        },
+        "score": 0.0686907172203064,
+        "bm25_score": 0.0,
+        "cosine_score": 0.0686907172203064,
+        "bm25_rank": null,
+        "dense_rank": 4
+      }
+    ],
+    "hybrid": [
+      {
+        "chunk": {
+          "id": "6711f00daa40eeb3",
+          "source": "05_it_services.md",
+          "title": "IT Accounts, Devices and Network Access",
+          "section": "IT-310: Temporary laptop loans",
+          "text": "Students whose personal computer is unavailable may borrow a laptop for up to seven calendar days from the IT Service Desk. Bring a valid university ID card and sign the equipment agreement. There is no rental fee, but the borrower is responsible for loss or damage.\n\nOne seven-day extension may be approved if no other student is waiting. Laptop availability is limited and cannot be guaranteed. Return the laptop, charger and carrying case together before the desk closes on the due date. This service is for temporary study access and does not transfer ownership of the device.",
+          "token_start": 0,
+          "token_end": 110
+        },
+        "score": 0.00819672131147541,
+        "bm25_score": 0.0,
+        "cosine_score": 0.07629992067813873,
+        "bm25_rank": null,
+        "dense_rank": 1
+      },
+      {
+        "chunk": {
+          "id": "63d316366509a9b4",
+          "source": "09_fees.md",
+          "title": "Tuition Payments and Refunds",
+          "section": "FIN-200: Refunds after course withdrawal",
+          "text": "Tuition is refunded according to the date the Registrar receives the approved withdrawal request. Withdrawal during the first ten teaching days qualifies for a 100 percent tuition refund. Withdrawal after that period but by the end of teaching week four qualifies for a 50 percent tuition refund. No tuition refund is available after week four.\n\nThe registration administration fee is nonrefundable in every case. A W notation on the transcript does not establish refund eligibility. Students must complete the withdrawal process with the Registrar; simply stopping attendance does not create a refund request. Approved refunds normally take 20 working days to reach the original payment method.",
+          "token_start": 0,
+          "token_end": 131
+        },
+        "score": 0.008064516129032258,
+        "bm25_score": 0.0,
+        "cosine_score": 0.07355232536792755,
+        "bm25_rank": null,
+        "dense_rank": 2
+      },
+      {
+        "chunk": {
+          "id": "6f616df3ee9da0be",
+          "source": "10_computing_course.md",
+          "title": "CS-301: Applied Machine Learning Course Guide",
+          "section": "Prerequisites and teaching format",
+          "text": "CS-301 is a three-credit undergraduate course in applied machine learning. Students must have passed CS-201 Programming II and MA-210 Probability before enrolling. A prerequisite exception requires approval from the department chair under the registration policy. The course meets for two lecture hours and two laboratory hours each week.\n\nTopics include data preparation, linear models, classification, clustering, evaluation metrics and responsible machine learning. The laboratory uses Python, NumPy, pandas and scikit-learn. Students need a computer capable of running a Python notebook; a dedicated GPU is not required. Temporary equipment support is available through the IT laptop loan service.",
+          "token_start": 0,
+          "token_end": 132
+        },
+        "score": 0.007936507936507936,
+        "bm25_score": 0.0,
+        "cosine_score": 0.06936773657798767,
+        "bm25_rank": null,
+        "dense_rank": 3
+      },
+      {
+        "chunk": {
+          "id": "f975a95003082ff2",
+          "source": "10_computing_course.md",
+          "title": "CS-301: Applied Machine Learning Course Guide",
+          "section": "Assessment structure",
+          "text": "The CS-301 final mark consists of laboratory exercises worth 25 percent, a midterm examination worth 20 percent, a team project worth 30 percent, and a final examination worth 25 percent. A total mark of at least 50 percent is required to pass. The university attendance eligibility rule also applies to the final examination.\n\nProject teams contain three or four students. Each team submits source code, a short report and a five-minute demonstration. The report must explain the dataset, preprocessing choices, model comparison and limitations. Each student also submits an individual contribution statement. Public datasets may be used if their license permits the intended use and their source is acknowledged.",
+          "token_start": 0,
+          "token_end": 137
+        },
+        "score": 0.0078125,
+        "bm25_score": 0.0,
+        "cosine_score": 0.0686907172203064,
+        "bm25_rank": null,
+        "dense_rank": 4
+      }
+    ]
+  },
+  "answer": {
+    "text": "I don't have enough evidence in the indexed documents to answer that question.",
+    "generator": "openai",
+    "sources": [],
+    "messages": [],
+    "abstained": true,
+    "citation_valid": true,
+    "warning": null,
+    "model": null,
+    "abstained_by": "relevance_gate",
+    "gate_passed_by": null
+  }
+}
